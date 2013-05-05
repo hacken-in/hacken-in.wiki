@@ -14,6 +14,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
 * [Hardware berlin](http://www.meetup.com/berlin-hardwhere/)
 * [HTML5 Berlin](http://www.meetup.com/Berlin-HTML5-User-Group/)
+* [Infracoders Berlin](http://www.meetup.com/Infracoders-Berlin/)
 * [Java User Group Berlin Brandenburg](http://www.jug-bb.de/)
 * [Joomla! User Group Berlin](http://www.joomla-in-berlin.de/)
 * [Perl Mongers Berlin](http://perlmongers.de/?BerlinPM)
