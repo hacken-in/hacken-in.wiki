@@ -11,7 +11,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
-* [GoogleDeveloerGroup Berlin](http://www.meetup.com/gdgberlin/)
+* [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
 * [Hardware berlin](http://www.meetup.com/berlin-hardwhere/)
 * [HTML5 Berlin](http://www.meetup.com/Berlin-HTML5-User-Group/)
 * [Java User Group Berlin Brandenburg](http://www.jug-bb.de/)
