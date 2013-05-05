@@ -1,4 +1,4 @@
-Hier sammeln wir alle Events, die Hacker in Berlin interessieren könnten.
+Hier sammeln wir alle Events, die Hacker in Berlin interessieren könnten. Die Liste brauchen wir, um unsere Kalender App für Berlin starten zu können. Inklusive filterbarem iCal Feed. Folgt @hacken_in auf [Twitter](http://twitter.com/hacken_in) oder [App.net](alpha.app.net/hacken_in) wenn Ihr auf dem Laufenden bleiben wollt !
 
 Wenn jemand noch weitere Events hat, einfach hinzufügen:
 
