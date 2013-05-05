@@ -13,6 +13,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [CBase Events](http://www.c-base.org/calender/)
 * [CCC Events](https://berlin.ccc.de/wiki/Termine)
 * [Clojure Conspiracy](http://www.meetup.com/Clojure-Berlin/)
+* [Cocoaheads Berlin](http://cocoaheads.org/de/Berlin/)
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
