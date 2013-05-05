@@ -25,6 +25,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
 * [ElasticSearch Usergroup Berlin](http://www.meetup.com/ElasticSearch-UG-Berlin/)
 * [Ember.js Berlin](http://www.meetup.com/Ember-js-Berlin/)
+* [Freitagsrunde Techtalks](http://wiki.freitagsrunde.org/Techtalks)
 * [The Functional Club](http://www.meetup.com/thefunclub/)
 * [Git Meetup Berlin](http://www.meetup.com/Git-Meetup-Berlin/)
 * [GDG Berlin Golang](http://www.meetup.com/golang-users-berlin/)
