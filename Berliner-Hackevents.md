@@ -12,6 +12,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
 * [Git Meetup Berlin](http://www.meetup.com/Git-Meetup-Berlin/)
+* [GDG Berlin Golang](http://www.meetup.com/golang-users-berlin/)
 * [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
 * [Hardware berlin](http://www.meetup.com/berlin-hardwhere/)
 * [Hacks/Hackers Berlin](http://meetupberlin.hackshackers.com/)
