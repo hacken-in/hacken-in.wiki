@@ -30,6 +30,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [GDG Berlin Golang](http://www.meetup.com/golang-users-berlin/)
 * [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
 * [Graph Database Berlin](http://www.meetup.com/graphdb-berlin/)
+* [guug - sage@guug Berlin](http://www.guug.de/lokal/berlin/)
 * [Hardware berlin](http://www.meetup.com/berlin-hardwhere/)
 * [Hacks/Hackers Berlin](http://meetupberlin.hackshackers.com/)
 * [Haskell Users Berlin](http://www.meetup.com/berlinhug/)
