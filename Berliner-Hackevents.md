@@ -14,6 +14,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
+* [ElasticSearch Usergroup Berlin](http://www.meetup.com/ElasticSearch-UG-Berlin/)
 * [The Functional Club](http://www.meetup.com/thefunclub/)
 * [Git Meetup Berlin](http://www.meetup.com/Git-Meetup-Berlin/)
 * [GDG Berlin Golang](http://www.meetup.com/golang-users-berlin/)
