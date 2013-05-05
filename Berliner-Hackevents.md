@@ -42,6 +42,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Joomla! User Group Berlin](http://www.joomla-in-berlin.de/)
 * [MongoDB Users Berlin](http://www.meetup.com/MUGBerlin/)
 * [OpenHack Berlin](http://www.meetup.com/Openhack-Berlin/)
+* [OpenStack User Group Berlin](http://www.meetup.com/OpenStack-User-Group-Berlin/)
 * [Perl Mongers Berlin](http://perlmongers.de/?BerlinPM)
 * [PHP Usergroup Berlin](http://www.bephpug.de/)
 * [Python Users Berlin](http://www.meetup.com/Python-Users-Berlin-PUB/)
