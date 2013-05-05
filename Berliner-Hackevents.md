@@ -2,6 +2,7 @@ Hier sammeln wir alle Events, die Hacker in Berlin interessieren könnten.
 
 Wenn jemand noch weitere Events hat, einfach hinzufügen:
 
+* [Android in Berlin](http://www.android-in-berlin.de/)
 * [apps.berlin.js](http://www.meetup.com/apps-berlin-js/)
 * [BerlinDevOps](http://www.meetup.com/blndevops/)
 * [Berlin Hack and Tell](http://www.meetup.com/Berlin-Hack-and-Tell/)
