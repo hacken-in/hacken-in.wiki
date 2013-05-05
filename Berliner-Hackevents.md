@@ -9,6 +9,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Berlin Tech Meetup](http://www.btechm.org/)
 * [Big Data Beers](http://www.meetup.com/Big-Data-Beers/)
 * [Berlin Desknot](http://www.meetup.com/Berlin-Desknots/)
+* [Berlin Vagrant](http://meetup.berlinvagrant.org/)
 * [CBase Events](http://www.c-base.org/calender/)
 * [CCC Events](https://berlin.ccc.de/wiki/Termine)
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
