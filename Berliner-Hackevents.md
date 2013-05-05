@@ -3,14 +3,18 @@ Hier sammeln wir alle Events, die Hacker in Berlin interessieren könnten.
 Wenn jemand noch weitere Events hat, einfach hinzufügen:
 
 * [apps.berlin.js](http://www.meetup.com/apps-berlin-js/)
+* [BerlinDevOps](http://www.meetup.com/blndevops/)
 * [Berlin Hack and Tell](http://www.meetup.com/Berlin-Hack-and-Tell/)
 * [BerlinJS](http://berlinjs.org/)
 * [Berlin Tech Meetup](http://www.btechm.org/)
+* [Big Data Beers](http://www.meetup.com/Big-Data-Beers/)
+* [Berlin Desknot](http://www.meetup.com/Berlin-Desknots/)
 * [CBase Events](http://www.c-base.org/calender/)
 * [CCC Events](https://berlin.ccc.de/wiki/Termine)
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
 * [Drupal Usergroup Berlin](http://www.drupalberlin.de/)
+* [The Functional Club](http://www.meetup.com/thefunclub/)
 * [Git Meetup Berlin](http://www.meetup.com/Git-Meetup-Berlin/)
 * [GDG Berlin Golang](http://www.meetup.com/golang-users-berlin/)
 * [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
