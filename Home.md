@@ -1,2 +1,2 @@
-# hacken.in/
+# hacken.in
 [[Berliner Hackevents]]
