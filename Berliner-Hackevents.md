@@ -49,4 +49,5 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Symfony Usergroup Berlin](http://www.meetup.com/sfugberlin/)
 * [TYPO3 User Group Berlin](http://www.btug.org/)
 * [Usability Stammtisch](http://www.meetup.com/Usability-Stammtisch-Berlin/)
+* [up.front.ug](http://www.meetup.com/up-front-ug/)
 * [Vimberlin](http://vimberlin.de/)
