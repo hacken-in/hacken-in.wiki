@@ -11,6 +11,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Big Data Beers](http://www.meetup.com/Big-Data-Beers/)
 * [Berlin Desknot](http://www.meetup.com/Berlin-Desknots/)
 * [Berlin Vagrant](http://meetup.berlinvagrant.org/)
+* [Bitcoin Lab Berlin](http://www.meetup.com/Bitcoin-Lab-Berlin/)
 * [CBase Events](http://www.c-base.org/calender/)
 * [CCC Events](https://berlin.ccc.de/wiki/Termine)
 * [Clojure Conspiracy](http://www.meetup.com/Clojure-Berlin/)
