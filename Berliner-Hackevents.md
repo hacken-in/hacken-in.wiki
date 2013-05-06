@@ -58,3 +58,4 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Usability Stammtisch](http://www.meetup.com/Usability-Stammtisch-Berlin/)
 * [up.front.ug](http://www.meetup.com/up-front-ug/)
 * [Vimberlin](http://vimberlin.de/)
+* [The Berlin Compiler Meetup](http://berlin.compilermeet.org/)
