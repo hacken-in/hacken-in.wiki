@@ -19,6 +19,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Clojure Conspiracy](http://www.meetup.com/Clojure-Berlin/)
 * [Cocoaheads Berlin](http://cocoaheads.org/de/Berlin/)
 * [Codemotion Berlin](http://www.meetup.com/Codemotion-Berlin/)
+* [Compiler Meetup](http://berlin.compilermeet.org/)
 * [Couchdb Berlin](http://berlin.couchdb.org/)
 * [Django User Group Berlin](http://lanyrd.com/series/django-user-group-berlin/)
 * [.net Developers Group Berlin Brandenburg](http://www.dotnetbb.de/)
