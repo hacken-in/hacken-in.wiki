@@ -37,6 +37,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [GoogleDeveloperGroup Berlin](http://www.meetup.com/gdgberlin/)
 * [Graph Database Berlin](http://www.meetup.com/graphdb-berlin/)
 * [guug - sage@guug Berlin](http://www.guug.de/lokal/berlin/)
+* [Goto Nights](http://gotocon.com/berlin-2013/upcomingevents/)
 * [Hardware berlin](http://www.meetup.com/berlin-hardwhere/)
 * [Hacks/Hackers Berlin](http://meetupberlin.hackshackers.com/)
 * [Haskell Users Berlin](http://www.meetup.com/berlinhug/)
