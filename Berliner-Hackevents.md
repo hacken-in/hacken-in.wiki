@@ -51,6 +51,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [MongoDB Users Berlin](http://www.meetup.com/MUGBerlin/)
 * [OpenHack Berlin](http://www.meetup.com/Openhack-Berlin/)
 * [OpenStack User Group Berlin](http://www.meetup.com/OpenStack-User-Group-Berlin/)
+* [OpenTechSchool](http://www.meetup.com/opentechschool-berlin/)
 * [Perl Mongers Berlin](http://perlmongers.de/?BerlinPM)
 * [PHP Usergroup Berlin](http://www.bephpug.de/)
 * [Python Users Berlin](http://www.meetup.com/Python-Users-Berlin-PUB/)
