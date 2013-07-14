@@ -15,6 +15,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [Berlin Tech Meetup](http://www.btechm.org/)
 * [Big Data Beers](http://www.meetup.com/Big-Data-Beers/)
 * [Berlin Desknot](http://www.meetup.com/Berlin-Desknots/)
+* [Berlin.ex](http://www.meetup.com/Elixir-Berlin/)
 * [Berlin Lispers](https://twitter.com/BerlinLispers)
 * [Berlin Vagrant](http://meetup.berlinvagrant.org/)
 * [Bitcoin Lab Berlin](http://www.meetup.com/Bitcoin-Lab-Berlin/)
