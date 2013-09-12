@@ -48,6 +48,7 @@ Wenn jemand noch weitere Events hat, einfach hinzufügen:
 * [iOS Beginners](http://www.meetup.com/iOS-Beginner/)
 * [Java User Group Berlin Brandenburg](http://www.jug-bb.de/)
 * [Joomla! User Group Berlin](http://www.joomla-in-berlin.de/)
+* [Magento Stammtisch Berlin](http://www.magento-stammtisch.de/berlin/)
 * [MongoDB Users Berlin](http://www.meetup.com/MUGBerlin/)
 * [OpenHack Berlin](http://www.meetup.com/Openhack-Berlin/)
 * [OpenStack User Group Berlin](http://www.meetup.com/OpenStack-User-Group-Berlin/)
