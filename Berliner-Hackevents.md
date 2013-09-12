@@ -5,7 +5,7 @@ Ach übrigens, für Köln haben wir schon [hacken.in/koeln](http://hacken.in/koe
 Wenn jemand noch weitere Events hat, einfach hinzufügen:
 
 * [Android in Berlin](http://www.android-in-berlin.de/)
-* [Angularjs Berlin](http://lanyrd.com/series/angularjs-berlin/)
+* [AngularJS Meetup Berlin](http://angular.berlinjs.org/)
 * [apps.berlin.js](http://www.meetup.com/apps-berlin-js/)
 * [Battle Hack Berlin](http://berlin.battlehack.org/)
 * [BerlinDevOps](http://www.meetup.com/blndevops/)
