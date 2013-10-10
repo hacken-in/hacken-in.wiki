@@ -8,3 +8,4 @@
 * Udacity + Coursera Stammtisch: Okt 10
 * Munich Indie Game Development: Okt 7
 * PHP Developers: Nov 13
+* Munich Node UG (@munichnug)
