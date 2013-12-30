@@ -23,3 +23,7 @@ Goal: Make it easier to monitor all our sources like mailing lists, RSS feeds an
 ## Find a better solution against Spam (was [#94](https://github.com/hacken-in/website/issues/94))
 
 Goal: We are using Recaptchas. They are helping us with Spam. But they suck. Let's find a better solution.
+
+## Load participants from external services (was [#92](https://github.com/hacken-in/website/issues/92))
+
+Goal: Show participants from other services.
