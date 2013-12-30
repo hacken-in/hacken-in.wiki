@@ -27,3 +27,7 @@ Goal: We are using Recaptchas. They are helping us with Spam. But they suck. Let
 ## Load participants from external services (was [#92](https://github.com/hacken-in/website/issues/92))
 
 Goal: Show participants from other services.
+
+## Allow others to show information from Hacken.in (was [#74](https://github.com/hacken-in/website/issues/74) and [#32](https://github.com/hacken-in/website/issues/32))
+
+Goal: Allow other people to show information from Hacken.in on their websites. Examples include venues that want to show all events taking place there. Ideas include a real API and iFrame codes.
