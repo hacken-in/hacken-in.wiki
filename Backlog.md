@@ -19,3 +19,7 @@ Goal: We are using Google for our Geocoding. It's not legal when we do not use i
 ## Make it easier to monitor sources (was [#96](https://github.com/hacken-in/website/issues/96))
 
 Goal: Make it easier to monitor all our sources like mailing lists, RSS feeds and iCal feeds. Also look at APIs like Meetup, OnRuby, Lanyrd and Xing.
+
+## Find a better solution against Spam (was [#94](https://github.com/hacken-in/website/issues/94))
+
+Goal: We are using Recaptchas. They are helping us with Spam. But they suck. Let's find a better solution.
