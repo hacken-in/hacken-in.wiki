@@ -31,3 +31,7 @@ Goal: Show participants from other services.
 ## Allow others to show information from Hacken.in (was [#74](https://github.com/hacken-in/website/issues/74) and [#32](https://github.com/hacken-in/website/issues/32))
 
 Goal: Allow other people to show information from Hacken.in on their websites. Examples include venues that want to show all events taking place there. Ideas include a real API and iFrame codes.
+
+## Manual Venue geolocation (was [#61](https://github.com/hacken-in/website/issues/61))
+
+Goal: Allow admins to set the location of a venue by hand. Some of the geolocations are wrong.
