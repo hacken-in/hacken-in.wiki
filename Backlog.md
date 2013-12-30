@@ -11,3 +11,7 @@ Goal: Migrate all data from MySQL to ArangoDB. Use Guacamole.
 ## Venue Page (was [#162](https://github.com/hacken-in/website/issues/162))
 
 Goal: Offer a website for each of the venues. It should show all events for this venue and some information about them.
+
+## Use a different Geocoder (was [#98](https://github.com/hacken-in/website/issues/98))
+
+Goal: We are using Google for our Geocoding. It's not legal when we do not use it in a Google Map – and we don't. We should change it to using a Open Street Map Source.
