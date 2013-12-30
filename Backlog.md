@@ -35,3 +35,7 @@ Goal: Allow other people to show information from Hacken.in on their websites. E
 ## Manual Venue geolocation (was [#61](https://github.com/hacken-in/website/issues/61))
 
 Goal: Allow admins to set the location of a venue by hand. Some of the geolocations are wrong.
+
+## Notify on changes of event/added comment (was [#39](https://github.com/hacken-in/website/issues/39))
+
+Goal: It should be possible to get notified via email when the event, single event changes or a new comment is added.
