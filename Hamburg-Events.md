@@ -37,6 +37,8 @@
 * [Non-Dev UG](http://www.meetup.com/Non-Dev-Usergroup/)
 * [E-Commerce Hacktable](http://www.meetup.com/E-Commerce-Hacktable/)
 * [Quantified Self HH](http://www.meetup.com/Quantified-Self-Hamburg/)
+* [Wordpress Meetup](http://wpmeetup-hamburg.de/)
+* [vizthink meetup](http://vizthink.de/category/hamburg/)
 
 ## Learning & Reach out
 
