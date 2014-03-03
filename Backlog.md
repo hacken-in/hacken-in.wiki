@@ -16,10 +16,6 @@ Goal: Offer a website for each of the venues. It should show all events for this
 
 Goal: We are using Google for our Geocoding. It's not legal when we do not use it in a Google Map – and we don't. We should change it to using a Open Street Map Source.
 
-## Make it easier to monitor sources (was [#96](https://github.com/hacken-in/website/issues/96))
-
-Goal: Make it easier to monitor all our sources like mailing lists, RSS feeds and iCal feeds. Also look at APIs like Meetup, OnRuby, Lanyrd and Xing.
-
 ## Find a better solution against Spam (was [#94](https://github.com/hacken-in/website/issues/94))
 
 Goal: We are using Recaptchas. They are helping us with Spam. But they suck. Let's find a better solution.
