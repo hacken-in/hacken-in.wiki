@@ -5,3 +5,4 @@ Stuttgarter Events:
 * Stammtisch der Linux User Group Stuttgart
 * Treffen der OWASP
 * Treffen der GUUG
+* Treffen der Openknowledge Stuttgart
