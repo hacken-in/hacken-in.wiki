@@ -7,3 +7,4 @@
 * [[Berliner Hackevents]]
 * [[München-Events]]
 * [[Stuttgarter Events]]
+* [[Hamburger Events]]
